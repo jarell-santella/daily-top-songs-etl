@@ -1,6 +1,6 @@
 # Daily Top Songs
 
-Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Wednesday, November 4, 2026. Updates daily shortly after 01:45 UTC.
+Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Thursday, December 24, 2026. Updates daily shortly after 01:45 UTC.
 
 > [!NOTE]  
 > Collection of Apple Music song data is currently disabled due to a critical error. It is not known when this will be fixed.
@@ -9,16 +9,16 @@ Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Wed
 
 |             | Rank            | Song            | Spotify Link                    | Apple Music Link                                                                             |
 | ----------- | --------------- | --------------- | ------------------------------- | -------------------------------------------------------------------------------------------- |
-| — | 1 | Tate McRae \- Housewife | [link](https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0) |  |
-| — | 2 | Judeline, KAROL G, rusowsky \- BbY WOW | [link](https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr) |  |
-| — | 3 | ADÉLA \- Nicole Kidman | [link](https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J) |  |
-| — | 4 | Ashe \- Stop The Wedding\! | [link](https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T) |  |
-| — | 5 | ADÉLA \- Ain't In LA | [link](https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9) |  |
-| — | 6 | Olivia Rodrigo \- the cure | [link](https://open.spotify.com/track/4EoJ151oQ5jY48z4RhSE96) |  |
-| +1 | 7 | sombr \- back to friends | [link](https://open.spotify.com/track/0FTmksd2dxiE5e3rWyJXs6) |  |
-| new | 8 | Malcolm Todd \- Earrings | [link](https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ) |  |
-| new | 9 | Katy Perry \- The One That Got Away | [link](https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N) |  |
-| new | 10 | The Goo Goo Dolls \- Iris | [link](https://open.spotify.com/track/6Qyc6fS4DsZjB2mRW9DsQs) |  |
+| new | 1 | Wham\! \- Last Christmas | [link](https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78) |  |
+| new | 2 | Mariah Carey \- All I Want for Christmas Is You | [link](https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn) |  |
+| new | 3 | Brenda Lee \- Rockin' Around The Christmas Tree | [link](https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97) |  |
+| new | 4 | Bobby Helms \- Jingle Bell Rock | [link](https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya) |  |
+| new | 5 | Sia \- Snowman | [link](https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq) |  |
+| new | 6 | Ariana Grande \- Santa Tell Me | [link](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) |  |
+| new | 7 | Kelly Clarkson \- Underneath the Tree | [link](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) |  |
+| new | 8 | Andy Williams \- It's the Most Wonderful Time of the Year | [link](https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A) |  |
+| new | 9 | José Feliciano \- Feliz Navidad | [link](https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972) |  |
+| new | 10 | Dean Martin \- Let It Snow\! Let It Snow\! Let It Snow\! | [link](https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg) |  |
 
 ## Apple Music
 
