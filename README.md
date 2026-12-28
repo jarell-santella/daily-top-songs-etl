@@ -1,6 +1,6 @@
 # Daily Top Songs
 
-Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Sunday, December 27, 2026. Updates daily shortly after 01:45 UTC.
+Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Monday, December 28, 2026. Updates daily shortly after 01:45 UTC.
 
 > [!NOTE]  
 > Collection of Apple Music song data is currently disabled due to a critical error. It is not known when this will be fixed.
@@ -12,13 +12,13 @@ Showing top 10 [Spotify](#spotify) and [Apple Music](#apple-music) songs for Sun
 | — | 1 | Wham\! \- Last Christmas | [link](https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78) |  |
 | — | 2 | Mariah Carey \- All I Want for Christmas Is You | [link](https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn) |  |
 | — | 3 | Brenda Lee \- Rockin' Around The Christmas Tree | [link](https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97) |  |
-| — | 4 | Bobby Helms \- Jingle Bell Rock | [link](https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya) |  |
-| +2 | 5 | Andy Williams \- It's the Most Wonderful Time of the Year | [link](https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A) |  |
-| +2 | 6 | José Feliciano \- Feliz Navidad | [link](https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972) |  |
-| -1 | 7 | Kelly Clarkson \- Underneath the Tree | [link](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) |  |
-| -3 | 8 | Ariana Grande \- Santa Tell Me | [link](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) |  |
-| new | 9 | The Ronettes \- Sleigh Ride | [link](https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr) |  |
-| -1 | 10 | Sia \- Snowman | [link](https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq) |  |
+| +6 | 4 | Sia \- Snowman | [link](https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq) |  |
+| -1 | 5 | Bobby Helms \- Jingle Bell Rock | [link](https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya) |  |
+| +2 | 6 | Ariana Grande \- Santa Tell Me | [link](https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb) |  |
+| — | 7 | Kelly Clarkson \- Underneath the Tree | [link](https://open.spotify.com/track/3YZE5qDV7u1ZD1gZc47ZeR) |  |
+| -3 | 8 | Andy Williams \- It's the Most Wonderful Time of the Year | [link](https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A) |  |
+| new | 9 | Ashe \- Stop The Wedding\! | [link](https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T) |  |
+| -4 | 10 | José Feliciano \- Feliz Navidad | [link](https://open.spotify.com/track/0oPdaY4dXtc3ZsaG17V972) |  |
 
 ## Apple Music
 
